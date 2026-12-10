@@ -7,7 +7,7 @@
 
 ![スクリーンショット](docs/screenshot.png)
 
-- デモ：（デプロイ後に URL を記入）
+- デモ：https://tokyo-wards-dashboard.vercel.app/
 - 使用技術：React 19 / TypeScript / Mantine 9 / ECharts 6 / Rspack 2 / Vitest / Biome / pnpm workspace
 
 ## 見てほしいところ
