@@ -1,0 +1,27 @@
+{
+    "name": "@twf/widgets",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "rspack dev",
+        "build": "rspack build"
+    },
+    "dependencies": {
+        "@twf/frame-bridge": "workspace:*",
+        "@twf/ward-data": "workspace:*",
+        "@twf/widget-contract": "workspace:*",
+        "echarts": "^6.1.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1"
+    },
+    "devDependencies": {
+        "@rspack/cli": "^2.3.1",
+        "@rspack/core": "^2.3.1",
+        "@rspack/dev-server": "^2.2.2",
+        "@rspack/plugin-react-refresh": "^2.0.2",
+        "@types/react": "^19.3.0",
+        "@types/react-dom": "^19.3.0",
+        "react-refresh": "^0.19.0"
+    }
+}

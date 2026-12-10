@@ -1,0 +1,49 @@
+{
+    "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+    "files": {
+        "includes": ["**", "!**/dist", "!**/node_modules", "!**/*.html", "!**/*.md", "!**/pnpm-lock.yaml"]
+    },
+    "formatter": {
+        "indentStyle": "space",
+        "indentWidth": 4,
+        "lineWidth": 120
+    },
+    "javascript": {
+        "formatter": {
+            "quoteStyle": "single"
+        }
+    },
+    "linter": {
+        "enabled": true
+    },
+    "assist": {
+        "actions": {
+            "source": {
+                "organizeImports": "on"
+            }
+        }
+    },
+    "overrides": [
+        {
+            "includes": ["**/*.yml", "**/*.yaml"],
+            "formatter": {
+                "indentWidth": 2
+            }
+        },
+        {
+            "includes": ["apps/dashboard/**/*.css"],
+            "linter": {
+                "rules": {
+                    "suspicious": {
+                        "noUnknownAtRules": {
+                            "level": "error",
+                            "options": {
+                                "ignore": ["mixin"]
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    ]
+}

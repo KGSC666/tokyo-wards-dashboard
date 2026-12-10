@@ -1,0 +1,13 @@
+{
+    "name": "@twf/frame-bridge",
+    "version": "0.1.0",
+    "description": "iframe と親ページを型安全につなぐ postMessage ライブラリ",
+    "private": true,
+    "type": "module",
+    "main": "./src/index.ts",
+    "types": "./src/index.ts",
+    "exports": {
+        ".": "./src/index.ts"
+    },
+    "sideEffects": false
+}

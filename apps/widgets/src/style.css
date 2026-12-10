@@ -1,0 +1,70 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
+    color: #1c2430;
+    background: #ffffff;
+}
+
+.widget {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.chart {
+    flex: 1;
+    min-height: 0;
+    padding: 4px 8px 4px 4px;
+}
+
+.empty {
+    display: grid;
+    place-items: center;
+    height: 100%;
+    margin: 0;
+    color: #6b7685;
+    font-size: 13px;
+    text-align: center;
+    padding: 16px;
+}
+
+.standalone-header {
+    padding: 16px 16px 4px;
+}
+
+.standalone-header h1 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.standalone-header p {
+    margin: 4px 0 0;
+    font-size: 12px;
+    color: #6b7685;
+}
+
+.standalone-header .warn {
+    color: #b8562f;
+}
+
+.standalone-footer {
+    padding: 8px 16px 12px;
+    font-size: 11px;
+    color: #6b7685;
+}
+
+.standalone-footer a {
+    color: inherit;
+}

@@ -1,0 +1,24 @@
+{
+    "name": "tokyo-wards-frames",
+    "private": true,
+    "type": "module",
+    "packageManager": "pnpm@10.28.0",
+    "engines": {
+        "node": ">=20"
+    },
+    "scripts": {
+        "dev": "pnpm --parallel --filter \"./apps/*\" dev",
+        "build": "pnpm --filter \"./apps/*\" build && node scripts/assemble.mjs",
+        "preview": "node scripts/preview.mjs",
+        "test": "vitest run",
+        "typecheck": "tsc -p packages/frame-bridge && tsc -p packages/ward-data && tsc -p packages/widget-contract && tsc -p apps/widgets && tsc -p apps/dashboard",
+        "lint": "biome check .",
+        "format": "biome format --write .",
+        "data": "node packages/ward-data/scripts/build-data.mjs"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "^2.6.6",
+        "typescript": "~5.9.3",
+        "vitest": "^3.2.7"
+    }
+}
